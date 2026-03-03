@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Auditorías | Computer Seed</title>
+<meta name="description" content="Auditorías TI para PYMES: controles, cumplimiento y gestión de riesgos.">
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-content">
+    <span class="brand-mark">💻</span> <span>Computer Seed</span>
+    <nav class="nav">
+      <a href="index.html#servicios">Servicios</a>
+      <a href="index.html#contacto">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container page">
+<a href="index.html" class="back-link">← Volver a la página principal</a>
+
+<header class="detail-header">
+  <h1 class="service-title"><strong>Auditorías</strong></h1>
+  <img src="https://source.unsplash.com/1200x600/?audit,report,security" alt="Auditorías TI" class="detail-hero">
+</header>
+
+<section class="detail-content">
+  <h2>¿Qué auditamos?</h2>
+  <ul>
+    <li>Gobierno y procesos de TI (políticas, procedimientos y KPI).</li>
+    <li>Controles de seguridad de la información.</li>
+    <li>Cumplimiento normativo y mejores prácticas.</li>
+    <li>Gestión de riesgos y continuidad del negocio.</li>
+    <li>Recomendaciones priorizadas y plan de remediación.</li>
+  </ul>
+
+  <h2>Video corto explicativo</h2>
+  <div class="video-wrapper">
+    <video controls preload="metadata" poster="https://source.unsplash.com/1200x675/?audit,security">
+      <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+      Tu navegador no soporta el video HTML5.
+    </video>
+  </div>
+</section>
+
+<section class="lead-form">
+<h2>¿Interesado en este servicio?</h2>
+<p>Déjanos tus datos y te contactaremos:</p>
+<form id="contact-form" data-service="Auditorías" novalidate>
+  <div class="form-field">
+    <label for="nombre">Nombre*</label>
+    <input id="nombre" name="nombre" type="text" placeholder="Tu nombre" required />
+    <small class="error" data-error-for="nombre"></small>
+  </div>
+
+  <div class="form-field">
+    <label for="email">Correo electrónico*</label>
+    <input id="email" name="email" type="email" placeholder="tucorreo@empresa.com" required />
+    <small class="error" data-error-for="email"></small>
+  </div>
+
+  <div class="form-field">
+    <label for="telefono"># Telefónico*</label>
+    <input id="telefono" name="telefono" type="tel" inputmode="tel"
+      placeholder="+57 300 000 0000"
+      pattern="^[0-9()+\-.\s]{7,20}$" required />
+    <small class="error" data-error-for="telefono"></small>
+  </div>
+
+  <button type="submit" class="btn">Quiero más información</button>
+  <p class="form-msg" id="form-msg" role="status" aria-live="polite"></p>
+  <p class="privacy">Al enviar, aceptas ser contactado con fines comerciales. No compartimos tus datos con terceros.</p>
+</form>
+</section>
+</main>
+
+<footer class="site-footer">
+<div class="container">
+  <p>© <span id="year"></span> Computer Seed — Soluciones TI para PYMES</p>
+</div>
+</footer>
+</body>
+</html>
